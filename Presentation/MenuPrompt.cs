@@ -1,3 +1,4 @@
+using ExpenseTracker.Application;
 using ExpenseTracker.Domain;
 using Spectre.Console;
 

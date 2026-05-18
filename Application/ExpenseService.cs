@@ -1,6 +1,8 @@
 using ExpenseTracker.DataAccess;
 using ExpenseTracker.Domain;
 
+namespace ExpenseTracker.Application;
+
 public class ExpenseService
 {
     private readonly IExpenseRepository _repository;

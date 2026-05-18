@@ -1,5 +1,8 @@
-﻿using ExpenseTracker.DataAccess;
+﻿using ExpenseTracker.Application;
+using ExpenseTracker.DataAccess;
 using ExpenseTracker.Presentation;
+
+namespace ExpenseTracker;
 
 class Program
 {
