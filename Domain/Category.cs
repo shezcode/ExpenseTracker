@@ -1,10 +1,11 @@
 namespace ExpenseTracker.Domain;
 
-public enum Category
-{
-  Food,
-  Transport,
-  Entertainment,
-  Utilities,
-  Other
-};
+public record Category(
+  Guid Id,
+  string Name,
+  string Description,
+  DateTime CreatedAt,
+  bool IsSystem,
+  int SortOrder,
+  decimal DefaultMonthlyLimit,
+  Guid? CreatedByUserId);
